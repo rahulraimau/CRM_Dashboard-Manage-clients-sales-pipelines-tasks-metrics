@@ -1,0 +1,18 @@
+[
+  {
+    "_id": "d1",
+    "title": "Website Revamp",
+    "clientId": "c1",
+    "value": 12000,
+    "stage": "Closed",
+    "clientName": "Acme Corp"
+  },
+  {
+    "_id": "d2",
+    "title": "Mobile App",
+    "clientId": "c2",
+    "value": 25000,
+    "stage": "Proposal",
+    "clientName": "Beta LLC"
+  }
+]
